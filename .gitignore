@@ -1,0 +1,18 @@
+# Excel lock/temp files
+~$*
+*.tmp
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python (in case the build script gets added later)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor
+.vscode/
+.idea/

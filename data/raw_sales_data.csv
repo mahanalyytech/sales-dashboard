@@ -1,0 +1,621 @@
+Deal ID,Date,Sales Rep,Region,Category,Product,Customer,Units,Unit Price,Revenue
+D-1001,2025-05-01,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Scale,Wonka Confections,2,12932,25864
+D-1002,2025-05-02,Grace Tanaka,APAC,Software,Atlas CRM Pro,Acme Healthcare,1,11038,11038
+D-1003,2025-05-05,Grace Tanaka,APAC,Hardware,EdgeBox Server,Dunder Mifflin,4,19671,78684
+D-1004,2025-05-05,Chen Wei,APAC,Subscriptions,Cloud Tier - Scale,Dunder Mifflin,1,13001,13001
+D-1005,2025-05-06,Brandon Cole,North America,Software,Atlas Analytics,Rekall Travel,1,9386,9386
+D-1006,2025-05-06,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Scale,Planet Express,1,16558,16558
+D-1007,2025-05-06,Erik Lindqvist,EMEA,Subscriptions,Cloud Tier - Growth,Aperture Labs,4,6368,25472
+D-1008,2025-05-07,Erik Lindqvist,EMEA,Software,Atlas Analytics,Vandelay Imports,3,8194,24582
+D-1009,2025-05-07,Felix Romero,LATAM,Software,Atlas Automate,Hooli Networks,1,6727,6727
+D-1010,2025-05-08,Chen Wei,APAC,Services,Training Bootcamp,Nakatomi Trading,1,4152,4152
+D-1011,2025-05-09,Felix Romero,LATAM,Software,Atlas CRM Pro,Umbrella Bio,3,13098,39294
+D-1012,2025-05-09,Brandon Cole,North America,Hardware,EdgeBox Server,Black Mesa Research,1,17996,17996
+D-1013,2025-05-12,Chen Wei,APAC,Hardware,EdgeBox Compact,Cyberdyne Robotics,1,9980,9980
+D-1014,2025-05-12,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Starter,Dunder Mifflin,1,2758,2758
+D-1015,2025-05-12,Henry Patel,North America,Software,Atlas Analytics,Northwind Logistics,3,7615,22845
+D-1016,2025-05-12,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Starter,Acme Healthcare,1,2469,2469
+D-1017,2025-05-13,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Growth,Stark Manufacturing,2,6067,12134
+D-1018,2025-05-13,Felix Romero,LATAM,Software,Atlas Analytics,Hooli Networks,1,8382,8382
+D-1019,2025-05-13,Erik Lindqvist,EMEA,Services,Training Bootcamp,Tyrell Group,1,3704,3704
+D-1020,2025-05-14,Chen Wei,APAC,Hardware,EdgeBox Sensor Kit,Buy n Large,1,3635,3635
+D-1021,2025-05-14,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Starter,Black Mesa Research,1,2121,2121
+D-1022,2025-05-15,Diana Okafor,EMEA,Software,Atlas CRM Pro,Vandelay Imports,6,13609,81654
+D-1023,2025-05-15,Henry Patel,North America,Software,Atlas Analytics,Soylent Foods,1,8437,8437
+D-1024,2025-05-15,Erik Lindqvist,EMEA,Services,Training Bootcamp,Weyland-Yutani,5,4740,23700
+D-1025,2025-05-16,Erik Lindqvist,EMEA,Services,Implementation,Aperture Labs,1,22116,22116
+D-1026,2025-05-16,Diana Okafor,EMEA,Software,Atlas Analytics,Aperture Labs,1,8637,8637
+D-1027,2025-05-19,Brandon Cole,North America,Subscriptions,Cloud Tier - Scale,Northwind Logistics,1,16264,16264
+D-1028,2025-05-20,Diana Okafor,EMEA,Hardware,EdgeBox Compact,Monsters Inc.,1,8719,8719
+D-1029,2025-05-21,Diana Okafor,EMEA,Services,Premium Support,Weyland-Yutani,1,6593,6593
+D-1030,2025-05-21,Grace Tanaka,APAC,Services,Implementation,Dunder Mifflin,3,19058,57174
+D-1031,2025-05-21,Brandon Cole,North America,Software,Atlas CRM Pro,Rekall Travel,4,13082,52328
+D-1032,2025-05-21,Diana Okafor,EMEA,Hardware,EdgeBox Server,Monsters Inc.,1,16291,16291
+D-1033,2025-05-22,Henry Patel,North America,Services,Training Bootcamp,Stark Manufacturing,1,4829,4829
+D-1034,2025-05-23,Diana Okafor,EMEA,Software,Atlas Automate,Weyland-Yutani,1,5850,5850
+D-1035,2025-05-26,Chen Wei,APAC,Services,Implementation,Acme Healthcare,10,20450,204500
+D-1036,2025-05-27,Erik Lindqvist,EMEA,Services,Implementation,Monsters Inc.,1,20658,20658
+D-1037,2025-05-27,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Scale,Black Mesa Research,1,14866,14866
+D-1038,2025-05-27,Chen Wei,APAC,Software,Atlas CRM Pro,Cogswell Cogs,1,10869,10869
+D-1039,2025-05-27,Diana Okafor,EMEA,Services,Implementation,Wayne Enterprises,5,22460,112300
+D-1040,2025-05-28,Brandon Cole,North America,Services,Implementation,Black Mesa Research,5,20048,100240
+D-1041,2025-05-29,Erik Lindqvist,EMEA,Services,Implementation,Tyrell Group,2,20680,41360
+D-1042,2025-05-29,Brandon Cole,North America,Software,Atlas CRM Pro,Planet Express,4,12227,48908
+D-1043,2025-05-30,Erik Lindqvist,EMEA,Software,Atlas Automate,Aperture Labs,3,7128,21384
+D-1044,2025-05-30,Chen Wei,APAC,Services,Premium Support,Buy n Large,1,7056,7056
+D-1045,2025-06-02,Erik Lindqvist,EMEA,Subscriptions,Cloud Tier - Growth,Wayne Enterprises,10,5342,53420
+D-1046,2025-06-03,Chen Wei,APAC,Hardware,EdgeBox Compact,Pied Piper Tech,2,10440,20880
+D-1047,2025-06-04,Henry Patel,North America,Hardware,EdgeBox Compact,Northwind Logistics,1,9575,9575
+D-1048,2025-06-04,Alicia Mendoza,North America,Hardware,EdgeBox Sensor Kit,Soylent Foods,2,2971,5942
+D-1049,2025-06-04,Grace Tanaka,APAC,Services,Training Bootcamp,Acme Healthcare,1,4761,4761
+D-1050,2025-06-05,Alicia Mendoza,North America,Hardware,EdgeBox Sensor Kit,Soylent Foods,1,2760,2760
+D-1051,2025-06-05,Alicia Mendoza,North America,Hardware,EdgeBox Sensor Kit,Massive Dynamic,2,3360,6720
+D-1052,2025-06-06,Chen Wei,APAC,Hardware,EdgeBox Server,Buy n Large,1,19619,19619
+D-1053,2025-06-06,Grace Tanaka,APAC,Software,Atlas CRM Pro,Cyberdyne Robotics,2,11396,22792
+D-1054,2025-06-06,Diana Okafor,EMEA,Hardware,EdgeBox Compact,Tyrell Group,2,8648,17296
+D-1055,2025-06-06,Henry Patel,North America,Hardware,EdgeBox Server,Massive Dynamic,3,17786,53358
+D-1056,2025-06-09,Diana Okafor,EMEA,Software,Atlas CRM Pro,Vandelay Imports,2,11203,22406
+D-1057,2025-06-09,Erik Lindqvist,EMEA,Hardware,EdgeBox Sensor Kit,Weyland-Yutani,2,3530,7060
+D-1058,2025-06-10,Brandon Cole,North America,Hardware,EdgeBox Compact,Soylent Foods,4,11222,44888
+D-1059,2025-06-11,Felix Romero,LATAM,Subscriptions,Cloud Tier - Scale,Krusty Krab Holdings,1,14962,14962
+D-1060,2025-06-11,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Starter,Cyberdyne Robotics,2,2550,5100
+D-1061,2025-06-11,Diana Okafor,EMEA,Hardware,EdgeBox Sensor Kit,Weyland-Yutani,1,3358,3358
+D-1062,2025-06-11,Felix Romero,LATAM,Subscriptions,Cloud Tier - Growth,Krusty Krab Holdings,1,6720,6720
+D-1063,2025-06-12,Felix Romero,LATAM,Services,Implementation,Vault-Tec Energy,1,19540,19540
+D-1064,2025-06-12,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Growth,Nakatomi Trading,5,6208,31040
+D-1065,2025-06-12,Alicia Mendoza,North America,Hardware,EdgeBox Compact,Wonka Confections,1,10640,10640
+D-1066,2025-06-12,Felix Romero,LATAM,Services,Premium Support,Oceanic Air,1,6856,6856
+D-1067,2025-06-13,Brandon Cole,North America,Hardware,EdgeBox Compact,Black Mesa Research,1,11129,11129
+D-1068,2025-06-13,Erik Lindqvist,EMEA,Hardware,EdgeBox Server,Vandelay Imports,1,15550,15550
+D-1069,2025-06-16,Henry Patel,North America,Services,Implementation,Massive Dynamic,2,21234,42468
+D-1070,2025-06-17,Alicia Mendoza,North America,Software,Atlas Analytics,Rekall Travel,1,9275,9275
+D-1071,2025-06-17,Henry Patel,North America,Software,Atlas CRM Pro,Massive Dynamic,10,10637,106370
+D-1072,2025-06-18,Felix Romero,LATAM,Services,Premium Support,Spacely Sprockets,3,8382,25146
+D-1073,2025-06-18,Henry Patel,North America,Software,Atlas Automate,Planet Express,1,6883,6883
+D-1074,2025-06-18,Erik Lindqvist,EMEA,Services,Training Bootcamp,Monsters Inc.,4,3916,15664
+D-1075,2025-06-18,Erik Lindqvist,EMEA,Hardware,EdgeBox Server,Gringotts Finance,2,20122,40244
+D-1076,2025-06-19,Diana Okafor,EMEA,Services,Implementation,Tyrell Group,2,19124,38248
+D-1077,2025-06-19,Henry Patel,North America,Services,Implementation,Northwind Logistics,1,21473,21473
+D-1078,2025-06-20,Grace Tanaka,APAC,Services,Premium Support,Acme Healthcare,5,7047,35235
+D-1079,2025-06-23,Diana Okafor,EMEA,Services,Premium Support,Vandelay Imports,1,7468,7468
+D-1080,2025-06-23,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Scale,Cyberdyne Robotics,3,16325,48975
+D-1081,2025-06-23,Alicia Mendoza,North America,Services,Implementation,Northwind Logistics,1,21529,21529
+D-1082,2025-06-23,Chen Wei,APAC,Software,Atlas CRM Pro,Pied Piper Tech,1,10962,10962
+D-1083,2025-06-24,Erik Lindqvist,EMEA,Services,Implementation,Gringotts Finance,3,21804,65412
+D-1084,2025-06-24,Alicia Mendoza,North America,Hardware,EdgeBox Sensor Kit,Massive Dynamic,2,3470,6940
+D-1085,2025-06-24,Alicia Mendoza,North America,Hardware,EdgeBox Server,Massive Dynamic,3,18655,55965
+D-1086,2025-06-24,Henry Patel,North America,Subscriptions,Cloud Tier - Growth,Stark Manufacturing,2,5492,10984
+D-1087,2025-06-25,Chen Wei,APAC,Subscriptions,Cloud Tier - Starter,Cogswell Cogs,5,2557,12785
+D-1088,2025-06-25,Chen Wei,APAC,Hardware,EdgeBox Compact,Acme Healthcare,2,11061,22122
+D-1089,2025-06-25,Grace Tanaka,APAC,Services,Implementation,Nakatomi Trading,1,22608,22608
+D-1090,2025-06-26,Brandon Cole,North America,Subscriptions,Cloud Tier - Scale,Wonka Confections,6,14937,89622
+D-1091,2025-06-26,Alicia Mendoza,North America,Hardware,EdgeBox Sensor Kit,Rekall Travel,2,2786,5572
+D-1092,2025-06-27,Grace Tanaka,APAC,Services,Premium Support,Acme Healthcare,1,7190,7190
+D-1093,2025-06-30,Chen Wei,APAC,Services,Implementation,Cyberdyne Robotics,2,25072,50144
+D-1094,2025-06-30,Henry Patel,North America,Services,Premium Support,Rekall Travel,3,7708,23124
+D-1095,2025-06-30,Diana Okafor,EMEA,Software,Atlas Analytics,Gringotts Finance,3,7847,23541
+D-1096,2025-06-30,Grace Tanaka,APAC,Hardware,EdgeBox Sensor Kit,Acme Healthcare,1,3032,3032
+D-1097,2025-07-01,Erik Lindqvist,EMEA,Hardware,EdgeBox Sensor Kit,Gringotts Finance,3,3393,10179
+D-1098,2025-07-01,Alicia Mendoza,North America,Services,Training Bootcamp,Massive Dynamic,1,4477,4477
+D-1099,2025-07-01,Diana Okafor,EMEA,Subscriptions,Cloud Tier - Scale,Monsters Inc.,2,14460,28920
+D-1100,2025-07-02,Erik Lindqvist,EMEA,Hardware,EdgeBox Server,Weyland-Yutani,2,16954,33908
+D-1101,2025-07-03,Felix Romero,LATAM,Services,Implementation,Vault-Tec Energy,2,21022,42044
+D-1102,2025-07-03,Erik Lindqvist,EMEA,Hardware,EdgeBox Compact,Vandelay Imports,1,8896,8896
+D-1103,2025-07-03,Chen Wei,APAC,Hardware,EdgeBox Server,Cyberdyne Robotics,2,16793,33586
+D-1104,2025-07-03,Erik Lindqvist,EMEA,Software,Atlas Analytics,Vandelay Imports,1,8145,8145
+D-1105,2025-07-04,Erik Lindqvist,EMEA,Software,Atlas CRM Pro,Globex Industries,2,12711,25422
+D-1106,2025-07-04,Henry Patel,North America,Software,Atlas Analytics,Northwind Logistics,2,8422,16844
+D-1107,2025-07-07,Alicia Mendoza,North America,Hardware,EdgeBox Compact,Planet Express,1,8522,8522
+D-1108,2025-07-07,Alicia Mendoza,North America,Software,Atlas Automate,Soylent Foods,6,7262,43572
+D-1109,2025-07-08,Brandon Cole,North America,Services,Training Bootcamp,Rekall Travel,2,4566,9132
+D-1110,2025-07-08,Grace Tanaka,APAC,Services,Premium Support,Dunder Mifflin,1,7699,7699
+D-1111,2025-07-09,Brandon Cole,North America,Hardware,EdgeBox Server,Massive Dynamic,1,15738,15738
+D-1112,2025-07-10,Chen Wei,APAC,Software,Atlas CRM Pro,Dunder Mifflin,1,12338,12338
+D-1113,2025-07-11,Erik Lindqvist,EMEA,Subscriptions,Cloud Tier - Scale,Gringotts Finance,2,14300,28600
+D-1114,2025-07-11,Erik Lindqvist,EMEA,Subscriptions,Cloud Tier - Growth,Vandelay Imports,1,6080,6080
+D-1115,2025-07-14,Chen Wei,APAC,Software,Atlas Analytics,Acme Healthcare,1,8009,8009
+D-1116,2025-07-14,Erik Lindqvist,EMEA,Services,Premium Support,Wayne Enterprises,1,7059,7059
+D-1117,2025-07-14,Erik Lindqvist,EMEA,Services,Training Bootcamp,Monsters Inc.,1,4324,4324
+D-1118,2025-07-15,Erik Lindqvist,EMEA,Software,Atlas CRM Pro,Wayne Enterprises,1,12627,12627
+D-1119,2025-07-15,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Growth,Wonka Confections,2,6474,12948
+D-1120,2025-07-15,Henry Patel,North America,Hardware,EdgeBox Compact,Soylent Foods,10,9612,96120
+D-1121,2025-07-16,Henry Patel,North America,Hardware,EdgeBox Sensor Kit,Rekall Travel,1,3363,3363
+D-1122,2025-07-17,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Scale,Dunder Mifflin,1,16437,16437
+D-1123,2025-07-17,Alicia Mendoza,North America,Services,Premium Support,Stark Manufacturing,1,7102,7102
+D-1124,2025-07-17,Grace Tanaka,APAC,Services,Training Bootcamp,Buy n Large,10,4399,43990
+D-1125,2025-07-18,Alicia Mendoza,North America,Hardware,EdgeBox Server,Black Mesa Research,2,17992,35984
+D-1126,2025-07-18,Alicia Mendoza,North America,Hardware,EdgeBox Server,Wonka Confections,1,20309,20309
+D-1127,2025-07-18,Henry Patel,North America,Software,Atlas Analytics,Northwind Logistics,10,8778,87780
+D-1128,2025-07-18,Chen Wei,APAC,Hardware,EdgeBox Compact,Cogswell Cogs,1,9529,9529
+D-1129,2025-07-21,Henry Patel,North America,Software,Atlas Analytics,Soylent Foods,1,9052,9052
+D-1130,2025-07-22,Grace Tanaka,APAC,Services,Premium Support,Dunder Mifflin,1,7615,7615
+D-1131,2025-07-22,Chen Wei,APAC,Software,Atlas Analytics,Pied Piper Tech,2,9404,18808
+D-1132,2025-07-22,Erik Lindqvist,EMEA,Software,Atlas CRM Pro,Gringotts Finance,2,13215,26430
+D-1133,2025-07-23,Chen Wei,APAC,Services,Premium Support,Cogswell Cogs,1,7123,7123
+D-1134,2025-07-23,Grace Tanaka,APAC,Services,Premium Support,Pied Piper Tech,3,8582,25746
+D-1135,2025-07-23,Grace Tanaka,APAC,Hardware,EdgeBox Server,Buy n Large,2,15536,31072
+D-1136,2025-07-23,Grace Tanaka,APAC,Services,Implementation,Nakatomi Trading,2,23003,46006
+D-1137,2025-07-24,Chen Wei,APAC,Services,Training Bootcamp,Cogswell Cogs,1,3696,3696
+D-1138,2025-07-25,Henry Patel,North America,Software,Atlas CRM Pro,Soylent Foods,1,12557,12557
+D-1139,2025-07-28,Erik Lindqvist,EMEA,Hardware,EdgeBox Sensor Kit,Weyland-Yutani,2,3538,7076
+D-1140,2025-07-28,Grace Tanaka,APAC,Hardware,EdgeBox Sensor Kit,Nakatomi Trading,2,3449,6898
+D-1141,2025-07-28,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Starter,Stark Manufacturing,1,2533,2533
+D-1142,2025-07-28,Diana Okafor,EMEA,Subscriptions,Cloud Tier - Scale,Wayne Enterprises,1,12753,12753
+D-1143,2025-07-29,Henry Patel,North America,Software,Atlas Automate,Wonka Confections,5,5528,27640
+D-1144,2025-07-30,Felix Romero,LATAM,Hardware,EdgeBox Sensor Kit,Oceanic Air,1,3230,3230
+D-1145,2025-07-30,Chen Wei,APAC,Software,Atlas Automate,Cyberdyne Robotics,1,7112,7112
+D-1146,2025-07-30,Diana Okafor,EMEA,Services,Premium Support,Tyrell Group,1,7810,7810
+D-1147,2025-07-31,Henry Patel,North America,Hardware,EdgeBox Compact,Soylent Foods,1,11109,11109
+D-1148,2025-08-01,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Scale,Pied Piper Tech,1,13639,13639
+D-1149,2025-08-01,Henry Patel,North America,Software,Atlas Analytics,Massive Dynamic,1,8140,8140
+D-1150,2025-08-01,Erik Lindqvist,EMEA,Software,Atlas CRM Pro,Weyland-Yutani,1,12237,12237
+D-1151,2025-08-04,Henry Patel,North America,Hardware,EdgeBox Compact,Massive Dynamic,2,9366,18732
+D-1152,2025-08-05,Chen Wei,APAC,Subscriptions,Cloud Tier - Growth,Acme Healthcare,5,6263,31315
+D-1153,2025-08-05,Henry Patel,North America,Software,Atlas CRM Pro,Black Mesa Research,2,10524,21048
+D-1154,2025-08-05,Grace Tanaka,APAC,Software,Atlas Automate,Cyberdyne Robotics,1,6476,6476
+D-1155,2025-08-06,Chen Wei,APAC,Hardware,EdgeBox Compact,Buy n Large,5,11174,55870
+D-1156,2025-08-06,Felix Romero,LATAM,Software,Atlas Analytics,Oceanic Air,5,7584,37920
+D-1157,2025-08-06,Grace Tanaka,APAC,Services,Training Bootcamp,Pied Piper Tech,1,4067,4067
+D-1158,2025-08-07,Henry Patel,North America,Hardware,EdgeBox Sensor Kit,Wonka Confections,2,3510,7020
+D-1159,2025-08-08,Diana Okafor,EMEA,Services,Premium Support,Globex Industries,2,8497,16994
+D-1160,2025-08-11,Brandon Cole,North America,Subscriptions,Cloud Tier - Growth,Planet Express,5,5644,28220
+D-1161,2025-08-11,Chen Wei,APAC,Software,Atlas CRM Pro,Acme Healthcare,2,11973,23946
+D-1162,2025-08-12,Grace Tanaka,APAC,Services,Premium Support,Pied Piper Tech,2,8047,16094
+D-1163,2025-08-12,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Starter,Nakatomi Trading,2,2677,5354
+D-1164,2025-08-13,Grace Tanaka,APAC,Hardware,EdgeBox Compact,Acme Healthcare,2,8969,17938
+D-1165,2025-08-13,Diana Okafor,EMEA,Hardware,EdgeBox Sensor Kit,Wayne Enterprises,10,3073,30730
+D-1166,2025-08-13,Felix Romero,LATAM,Software,Atlas CRM Pro,Oceanic Air,1,13686,13686
+D-1167,2025-08-13,Henry Patel,North America,Software,Atlas Analytics,Massive Dynamic,4,8748,34992
+D-1168,2025-08-14,Diana Okafor,EMEA,Software,Atlas Automate,Vandelay Imports,1,6909,6909
+D-1169,2025-08-14,Diana Okafor,EMEA,Hardware,EdgeBox Server,Aperture Labs,2,19559,39118
+D-1170,2025-08-14,Erik Lindqvist,EMEA,Software,Atlas Automate,Tyrell Group,1,6973,6973
+D-1171,2025-08-15,Chen Wei,APAC,Software,Atlas CRM Pro,Pied Piper Tech,2,11057,22114
+D-1172,2025-08-18,Erik Lindqvist,EMEA,Software,Atlas CRM Pro,Tyrell Group,2,12094,24188
+D-1173,2025-08-18,Henry Patel,North America,Services,Premium Support,Black Mesa Research,1,6620,6620
+D-1174,2025-08-19,Erik Lindqvist,EMEA,Services,Premium Support,Globex Industries,1,7453,7453
+D-1175,2025-08-20,Henry Patel,North America,Subscriptions,Cloud Tier - Scale,Planet Express,1,12676,12676
+D-1176,2025-08-21,Chen Wei,APAC,Hardware,EdgeBox Compact,Cogswell Cogs,2,9942,19884
+D-1177,2025-08-22,Henry Patel,North America,Services,Training Bootcamp,Rekall Travel,1,4454,4454
+D-1178,2025-08-22,Diana Okafor,EMEA,Services,Implementation,Monsters Inc.,3,21431,64293
+D-1179,2025-08-22,Grace Tanaka,APAC,Services,Implementation,Nakatomi Trading,1,21517,21517
+D-1180,2025-08-25,Chen Wei,APAC,Subscriptions,Cloud Tier - Growth,Dunder Mifflin,2,6597,13194
+D-1181,2025-08-25,Brandon Cole,North America,Subscriptions,Cloud Tier - Scale,Black Mesa Research,3,14745,44235
+D-1182,2025-08-25,Felix Romero,LATAM,Subscriptions,Cloud Tier - Growth,Initech Systems,1,6672,6672
+D-1183,2025-08-26,Alicia Mendoza,North America,Hardware,EdgeBox Compact,Wonka Confections,1,10029,10029
+D-1184,2025-08-26,Henry Patel,North America,Hardware,EdgeBox Server,Stark Manufacturing,2,18304,36608
+D-1185,2025-08-26,Erik Lindqvist,EMEA,Subscriptions,Cloud Tier - Starter,Vandelay Imports,3,2649,7947
+D-1186,2025-08-26,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Starter,Wonka Confections,1,2237,2237
+D-1187,2025-08-27,Felix Romero,LATAM,Software,Atlas CRM Pro,Umbrella Bio,3,12239,36717
+D-1188,2025-08-27,Chen Wei,APAC,Subscriptions,Cloud Tier - Scale,Nakatomi Trading,10,12724,127240
+D-1189,2025-08-27,Grace Tanaka,APAC,Services,Implementation,Dunder Mifflin,1,21142,21142
+D-1190,2025-08-28,Alicia Mendoza,North America,Software,Atlas Automate,Soylent Foods,4,5536,22144
+D-1191,2025-08-29,Grace Tanaka,APAC,Services,Premium Support,Cogswell Cogs,1,6990,6990
+D-1192,2025-08-29,Brandon Cole,North America,Hardware,EdgeBox Sensor Kit,Rekall Travel,1,3371,3371
+D-1193,2025-08-29,Erik Lindqvist,EMEA,Software,Atlas CRM Pro,Vandelay Imports,2,12358,24716
+D-1194,2025-08-29,Erik Lindqvist,EMEA,Hardware,EdgeBox Server,Tyrell Group,2,16863,33726
+D-1195,2025-09-01,Grace Tanaka,APAC,Software,Atlas Automate,Cyberdyne Robotics,1,6791,6791
+D-1196,2025-09-01,Felix Romero,LATAM,Software,Atlas Analytics,Oceanic Air,6,7333,43998
+D-1197,2025-09-01,Brandon Cole,North America,Hardware,EdgeBox Sensor Kit,Rekall Travel,2,3401,6802
+D-1198,2025-09-01,Brandon Cole,North America,Services,Implementation,Northwind Logistics,5,19834,99170
+D-1199,2025-09-02,Felix Romero,LATAM,Software,Atlas Analytics,Oceanic Air,3,7845,23535
+D-1200,2025-09-02,Brandon Cole,North America,Services,Implementation,Wonka Confections,2,20162,40324
+D-1201,2025-09-02,Brandon Cole,North America,Services,Training Bootcamp,Stark Manufacturing,1,3814,3814
+D-1202,2025-09-02,Felix Romero,LATAM,Subscriptions,Cloud Tier - Scale,Krusty Krab Holdings,4,12967,51868
+D-1203,2025-09-03,Diana Okafor,EMEA,Software,Atlas Automate,Tyrell Group,4,6699,26796
+D-1204,2025-09-03,Henry Patel,North America,Services,Premium Support,Planet Express,2,8360,16720
+D-1205,2025-09-03,Felix Romero,LATAM,Subscriptions,Cloud Tier - Growth,Hooli Networks,1,5223,5223
+D-1206,2025-09-04,Erik Lindqvist,EMEA,Subscriptions,Cloud Tier - Starter,Globex Industries,1,2093,2093
+D-1207,2025-09-04,Alicia Mendoza,North America,Software,Atlas CRM Pro,Black Mesa Research,3,10476,31428
+D-1208,2025-09-04,Brandon Cole,North America,Subscriptions,Cloud Tier - Starter,Rekall Travel,1,2439,2439
+D-1209,2025-09-05,Henry Patel,North America,Subscriptions,Cloud Tier - Starter,Massive Dynamic,2,2382,4764
+D-1210,2025-09-08,Henry Patel,North America,Software,Atlas Analytics,Black Mesa Research,10,7440,74400
+D-1211,2025-09-09,Diana Okafor,EMEA,Subscriptions,Cloud Tier - Scale,Monsters Inc.,10,14605,146050
+D-1212,2025-09-10,Felix Romero,LATAM,Hardware,EdgeBox Compact,Oceanic Air,1,9325,9325
+D-1213,2025-09-10,Felix Romero,LATAM,Software,Atlas Analytics,Hooli Networks,1,8955,8955
+D-1214,2025-09-10,Chen Wei,APAC,Hardware,EdgeBox Sensor Kit,Acme Healthcare,2,2856,5712
+D-1215,2025-09-11,Chen Wei,APAC,Subscriptions,Cloud Tier - Starter,Nakatomi Trading,5,2263,11315
+D-1216,2025-09-11,Felix Romero,LATAM,Software,Atlas Automate,Vault-Tec Energy,2,7258,14516
+D-1217,2025-09-11,Brandon Cole,North America,Subscriptions,Cloud Tier - Growth,Rekall Travel,1,5133,5133
+D-1218,2025-09-11,Diana Okafor,EMEA,Hardware,EdgeBox Sensor Kit,Monsters Inc.,2,3680,7360
+D-1219,2025-09-12,Brandon Cole,North America,Services,Training Bootcamp,Northwind Logistics,2,4674,9348
+D-1220,2025-09-12,Grace Tanaka,APAC,Software,Atlas Automate,Cyberdyne Robotics,1,6770,6770
+D-1221,2025-09-12,Chen Wei,APAC,Subscriptions,Cloud Tier - Scale,Dunder Mifflin,1,13910,13910
+D-1222,2025-09-15,Erik Lindqvist,EMEA,Subscriptions,Cloud Tier - Scale,Monsters Inc.,1,13365,13365
+D-1223,2025-09-15,Henry Patel,North America,Hardware,EdgeBox Server,Black Mesa Research,2,18380,36760
+D-1224,2025-09-15,Erik Lindqvist,EMEA,Services,Implementation,Weyland-Yutani,5,24091,120455
+D-1225,2025-09-15,Chen Wei,APAC,Hardware,EdgeBox Compact,Acme Healthcare,2,10900,21800
+D-1226,2025-09-16,Brandon Cole,North America,Hardware,EdgeBox Compact,Stark Manufacturing,2,9132,18264
+D-1227,2025-09-17,Grace Tanaka,APAC,Software,Atlas Analytics,Cyberdyne Robotics,3,9481,28443
+D-1228,2025-09-17,Grace Tanaka,APAC,Software,Atlas CRM Pro,Dunder Mifflin,1,11049,11049
+D-1229,2025-09-18,Diana Okafor,EMEA,Software,Atlas CRM Pro,Aperture Labs,5,13221,66105
+D-1230,2025-09-18,Chen Wei,APAC,Software,Atlas Automate,Acme Healthcare,1,7033,7033
+D-1231,2025-09-18,Chen Wei,APAC,Subscriptions,Cloud Tier - Scale,Dunder Mifflin,2,12348,24696
+D-1232,2025-09-19,Diana Okafor,EMEA,Software,Atlas Automate,Weyland-Yutani,1,5993,5993
+D-1233,2025-09-19,Alicia Mendoza,North America,Hardware,EdgeBox Server,Rekall Travel,4,18663,74652
+D-1234,2025-09-19,Henry Patel,North America,Subscriptions,Cloud Tier - Starter,Northwind Logistics,2,2454,4908
+D-1235,2025-09-22,Grace Tanaka,APAC,Software,Atlas CRM Pro,Cogswell Cogs,1,12254,12254
+D-1236,2025-09-22,Brandon Cole,North America,Services,Training Bootcamp,Black Mesa Research,1,4233,4233
+D-1237,2025-09-22,Alicia Mendoza,North America,Services,Implementation,Planet Express,1,21253,21253
+D-1238,2025-09-23,Felix Romero,LATAM,Software,Atlas Analytics,Hooli Networks,2,8901,17802
+D-1239,2025-09-24,Chen Wei,APAC,Software,Atlas CRM Pro,Pied Piper Tech,1,13129,13129
+D-1240,2025-09-24,Henry Patel,North America,Subscriptions,Cloud Tier - Scale,Planet Express,4,15855,63420
+D-1241,2025-09-24,Henry Patel,North America,Software,Atlas CRM Pro,Wonka Confections,1,13048,13048
+D-1242,2025-09-25,Erik Lindqvist,EMEA,Services,Training Bootcamp,Weyland-Yutani,10,4254,42540
+D-1243,2025-09-25,Diana Okafor,EMEA,Hardware,EdgeBox Compact,Aperture Labs,3,8471,25413
+D-1244,2025-09-25,Erik Lindqvist,EMEA,Software,Atlas Analytics,Aperture Labs,1,8245,8245
+D-1245,2025-09-26,Felix Romero,LATAM,Software,Atlas Automate,Oceanic Air,2,6145,12290
+D-1246,2025-09-26,Erik Lindqvist,EMEA,Software,Atlas Analytics,Weyland-Yutani,1,8761,8761
+D-1247,2025-09-26,Erik Lindqvist,EMEA,Hardware,EdgeBox Sensor Kit,Wayne Enterprises,1,3354,3354
+D-1248,2025-09-26,Grace Tanaka,APAC,Software,Atlas Automate,Nakatomi Trading,1,6298,6298
+D-1249,2025-09-29,Grace Tanaka,APAC,Hardware,EdgeBox Compact,Nakatomi Trading,20,11117,222340
+D-1250,2025-09-29,Grace Tanaka,APAC,Hardware,EdgeBox Sensor Kit,Cogswell Cogs,3,3372,10116
+D-1251,2025-09-29,Chen Wei,APAC,Subscriptions,Cloud Tier - Starter,Nakatomi Trading,4,2065,8260
+D-1252,2025-09-30,Felix Romero,LATAM,Services,Implementation,Spacely Sprockets,1,19713,19713
+D-1253,2025-09-30,Felix Romero,LATAM,Hardware,EdgeBox Sensor Kit,Oceanic Air,2,3271,6542
+D-1254,2025-09-30,Grace Tanaka,APAC,Hardware,EdgeBox Sensor Kit,Nakatomi Trading,2,3642,7284
+D-1255,2025-10-01,Henry Patel,North America,Services,Training Bootcamp,Rekall Travel,5,3718,18590
+D-1256,2025-10-01,Henry Patel,North America,Hardware,EdgeBox Server,Wonka Confections,4,20693,82772
+D-1257,2025-10-02,Brandon Cole,North America,Services,Premium Support,Soylent Foods,6,7377,44262
+D-1258,2025-10-02,Felix Romero,LATAM,Subscriptions,Cloud Tier - Growth,Hooli Networks,2,6090,12180
+D-1259,2025-10-03,Chen Wei,APAC,Subscriptions,Cloud Tier - Scale,Nakatomi Trading,5,15099,75495
+D-1260,2025-10-03,Diana Okafor,EMEA,Software,Atlas Analytics,Vandelay Imports,2,7829,15658
+D-1261,2025-10-03,Felix Romero,LATAM,Services,Training Bootcamp,Spacely Sprockets,1,4583,4583
+D-1262,2025-10-06,Brandon Cole,North America,Hardware,EdgeBox Compact,Rekall Travel,10,10443,104430
+D-1263,2025-10-07,Brandon Cole,North America,Software,Atlas Automate,Black Mesa Research,2,6304,12608
+D-1264,2025-10-07,Felix Romero,LATAM,Software,Atlas Automate,Krusty Krab Holdings,2,6668,13336
+D-1265,2025-10-07,Chen Wei,APAC,Services,Implementation,Cogswell Cogs,10,19066,190660
+D-1266,2025-10-07,Chen Wei,APAC,Hardware,EdgeBox Compact,Cyberdyne Robotics,1,11078,11078
+D-1267,2025-10-08,Brandon Cole,North America,Hardware,EdgeBox Compact,Massive Dynamic,4,9949,39796
+D-1268,2025-10-08,Erik Lindqvist,EMEA,Subscriptions,Cloud Tier - Starter,Wayne Enterprises,1,2161,2161
+D-1269,2025-10-08,Chen Wei,APAC,Software,Atlas Automate,Nakatomi Trading,2,7172,14344
+D-1270,2025-10-09,Alicia Mendoza,North America,Software,Atlas Analytics,Northwind Logistics,5,9191,45955
+D-1271,2025-10-10,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Starter,Nakatomi Trading,1,2680,2680
+D-1272,2025-10-10,Erik Lindqvist,EMEA,Services,Premium Support,Vandelay Imports,3,7916,23748
+D-1273,2025-10-13,Alicia Mendoza,North America,Software,Atlas Automate,Planet Express,1,6332,6332
+D-1274,2025-10-14,Felix Romero,LATAM,Subscriptions,Cloud Tier - Scale,Hooli Networks,2,16069,32138
+D-1275,2025-10-14,Chen Wei,APAC,Hardware,EdgeBox Sensor Kit,Cogswell Cogs,2,3026,6052
+D-1276,2025-10-15,Henry Patel,North America,Hardware,EdgeBox Server,Soylent Foods,1,16867,16867
+D-1277,2025-10-15,Grace Tanaka,APAC,Hardware,EdgeBox Server,Buy n Large,5,19693,98465
+D-1278,2025-10-15,Felix Romero,LATAM,Hardware,EdgeBox Server,Krusty Krab Holdings,1,20678,20678
+D-1279,2025-10-16,Henry Patel,North America,Software,Atlas CRM Pro,Stark Manufacturing,5,12020,60100
+D-1280,2025-10-16,Diana Okafor,EMEA,Subscriptions,Cloud Tier - Starter,Aperture Labs,1,2243,2243
+D-1281,2025-10-16,Henry Patel,North America,Hardware,EdgeBox Compact,Northwind Logistics,3,9597,28791
+D-1282,2025-10-17,Grace Tanaka,APAC,Hardware,EdgeBox Sensor Kit,Acme Healthcare,1,3267,3267
+D-1283,2025-10-17,Erik Lindqvist,EMEA,Software,Atlas Analytics,Weyland-Yutani,1,9174,9174
+D-1284,2025-10-17,Brandon Cole,North America,Software,Atlas Automate,Stark Manufacturing,1,6966,6966
+D-1285,2025-10-20,Chen Wei,APAC,Hardware,EdgeBox Server,Cogswell Cogs,2,18000,36000
+D-1286,2025-10-20,Chen Wei,APAC,Subscriptions,Cloud Tier - Scale,Pied Piper Tech,6,14584,87504
+D-1287,2025-10-20,Chen Wei,APAC,Hardware,EdgeBox Sensor Kit,Cogswell Cogs,1,3097,3097
+D-1288,2025-10-21,Felix Romero,LATAM,Services,Training Bootcamp,Krusty Krab Holdings,1,4187,4187
+D-1289,2025-10-21,Henry Patel,North America,Software,Atlas CRM Pro,Black Mesa Research,1,10595,10595
+D-1290,2025-10-21,Erik Lindqvist,EMEA,Subscriptions,Cloud Tier - Scale,Globex Industries,2,13480,26960
+D-1291,2025-10-22,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Starter,Planet Express,1,2493,2493
+D-1292,2025-10-22,Grace Tanaka,APAC,Software,Atlas Automate,Buy n Large,2,5501,11002
+D-1293,2025-10-23,Diana Okafor,EMEA,Software,Atlas CRM Pro,Monsters Inc.,1,10745,10745
+D-1294,2025-10-24,Henry Patel,North America,Subscriptions,Cloud Tier - Scale,Northwind Logistics,2,14581,29162
+D-1295,2025-10-24,Henry Patel,North America,Services,Training Bootcamp,Rekall Travel,1,3788,3788
+D-1296,2025-10-24,Felix Romero,LATAM,Services,Training Bootcamp,Hooli Networks,2,4663,9326
+D-1297,2025-10-24,Erik Lindqvist,EMEA,Subscriptions,Cloud Tier - Starter,Monsters Inc.,1,2217,2217
+D-1298,2025-10-27,Erik Lindqvist,EMEA,Hardware,EdgeBox Compact,Vandelay Imports,2,9768,19536
+D-1299,2025-10-27,Erik Lindqvist,EMEA,Hardware,EdgeBox Compact,Wayne Enterprises,2,9927,19854
+D-1300,2025-10-28,Felix Romero,LATAM,Software,Atlas Automate,Hooli Networks,2,7274,14548
+D-1301,2025-10-28,Henry Patel,North America,Subscriptions,Cloud Tier - Growth,Wonka Confections,2,5485,10970
+D-1302,2025-10-28,Erik Lindqvist,EMEA,Services,Training Bootcamp,Gringotts Finance,1,4346,4346
+D-1303,2025-10-28,Diana Okafor,EMEA,Software,Atlas CRM Pro,Vandelay Imports,2,10389,20778
+D-1304,2025-10-29,Brandon Cole,North America,Subscriptions,Cloud Tier - Growth,Soylent Foods,1,6091,6091
+D-1305,2025-10-29,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Growth,Dunder Mifflin,1,5459,5459
+D-1306,2025-10-29,Felix Romero,LATAM,Hardware,EdgeBox Compact,Vault-Tec Energy,1,10590,10590
+D-1307,2025-10-29,Diana Okafor,EMEA,Services,Training Bootcamp,Globex Industries,5,3791,18955
+D-1308,2025-10-30,Alicia Mendoza,North America,Services,Implementation,Planet Express,1,23643,23643
+D-1309,2025-10-30,Erik Lindqvist,EMEA,Software,Atlas CRM Pro,Globex Industries,1,12370,12370
+D-1310,2025-10-31,Erik Lindqvist,EMEA,Services,Premium Support,Monsters Inc.,3,6677,20031
+D-1311,2025-10-31,Erik Lindqvist,EMEA,Hardware,EdgeBox Server,Wayne Enterprises,1,19248,19248
+D-1312,2025-10-31,Chen Wei,APAC,Software,Atlas CRM Pro,Nakatomi Trading,1,11262,11262
+D-1313,2025-11-03,Chen Wei,APAC,Subscriptions,Cloud Tier - Starter,Buy n Large,2,2332,4664
+D-1314,2025-11-03,Felix Romero,LATAM,Software,Atlas Analytics,Oceanic Air,4,7696,30784
+D-1315,2025-11-04,Diana Okafor,EMEA,Software,Atlas CRM Pro,Gringotts Finance,1,11808,11808
+D-1316,2025-11-04,Felix Romero,LATAM,Hardware,EdgeBox Compact,Spacely Sprockets,2,8364,16728
+D-1317,2025-11-04,Diana Okafor,EMEA,Software,Atlas CRM Pro,Wayne Enterprises,1,10775,10775
+D-1318,2025-11-05,Brandon Cole,North America,Subscriptions,Cloud Tier - Growth,Wonka Confections,1,5498,5498
+D-1319,2025-11-05,Henry Patel,North America,Software,Atlas Automate,Planet Express,2,6603,13206
+D-1320,2025-11-05,Henry Patel,North America,Services,Training Bootcamp,Massive Dynamic,2,4427,8854
+D-1321,2025-11-06,Henry Patel,North America,Services,Training Bootcamp,Black Mesa Research,2,4281,8562
+D-1322,2025-11-07,Chen Wei,APAC,Software,Atlas Automate,Pied Piper Tech,3,6288,18864
+D-1323,2025-11-07,Henry Patel,North America,Software,Atlas Analytics,Planet Express,3,8381,25143
+D-1324,2025-11-10,Alicia Mendoza,North America,Services,Training Bootcamp,Planet Express,4,3958,15832
+D-1325,2025-11-10,Erik Lindqvist,EMEA,Software,Atlas CRM Pro,Vandelay Imports,2,10363,20726
+D-1326,2025-11-10,Brandon Cole,North America,Services,Training Bootcamp,Northwind Logistics,5,3657,18285
+D-1327,2025-11-10,Alicia Mendoza,North America,Hardware,EdgeBox Compact,Rekall Travel,1,8728,8728
+D-1328,2025-11-11,Felix Romero,LATAM,Services,Implementation,Oceanic Air,3,24685,74055
+D-1329,2025-11-11,Chen Wei,APAC,Subscriptions,Cloud Tier - Growth,Buy n Large,1,5421,5421
+D-1330,2025-11-11,Chen Wei,APAC,Subscriptions,Cloud Tier - Scale,Cyberdyne Robotics,3,15614,46842
+D-1331,2025-11-11,Henry Patel,North America,Subscriptions,Cloud Tier - Growth,Rekall Travel,1,6582,6582
+D-1332,2025-11-12,Chen Wei,APAC,Hardware,EdgeBox Compact,Cyberdyne Robotics,10,10462,104620
+D-1333,2025-11-12,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Starter,Buy n Large,5,2680,13400
+D-1334,2025-11-12,Brandon Cole,North America,Software,Atlas Analytics,Northwind Logistics,1,8939,8939
+D-1335,2025-11-13,Alicia Mendoza,North America,Services,Implementation,Planet Express,1,20134,20134
+D-1336,2025-11-13,Alicia Mendoza,North America,Software,Atlas Automate,Wonka Confections,1,7199,7199
+D-1337,2025-11-14,Diana Okafor,EMEA,Hardware,EdgeBox Compact,Tyrell Group,10,9862,98620
+D-1338,2025-11-14,Erik Lindqvist,EMEA,Software,Atlas CRM Pro,Tyrell Group,2,11738,23476
+D-1339,2025-11-14,Felix Romero,LATAM,Subscriptions,Cloud Tier - Growth,Vault-Tec Energy,1,6044,6044
+D-1340,2025-11-17,Chen Wei,APAC,Hardware,EdgeBox Compact,Dunder Mifflin,1,9912,9912
+D-1341,2025-11-17,Diana Okafor,EMEA,Hardware,EdgeBox Compact,Tyrell Group,3,11019,33057
+D-1342,2025-11-17,Grace Tanaka,APAC,Services,Training Bootcamp,Cogswell Cogs,1,3876,3876
+D-1343,2025-11-17,Brandon Cole,North America,Services,Premium Support,Black Mesa Research,2,8005,16010
+D-1344,2025-11-18,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Growth,Cogswell Cogs,4,6673,26692
+D-1345,2025-11-18,Diana Okafor,EMEA,Services,Premium Support,Vandelay Imports,3,7124,21372
+D-1346,2025-11-18,Alicia Mendoza,North America,Hardware,EdgeBox Server,Massive Dynamic,5,15934,79670
+D-1347,2025-11-19,Diana Okafor,EMEA,Subscriptions,Cloud Tier - Scale,Vandelay Imports,1,13366,13366
+D-1348,2025-11-19,Erik Lindqvist,EMEA,Services,Implementation,Monsters Inc.,1,21071,21071
+D-1349,2025-11-19,Henry Patel,North America,Services,Premium Support,Stark Manufacturing,3,8000,24000
+D-1350,2025-11-19,Felix Romero,LATAM,Hardware,EdgeBox Server,Hooli Networks,1,15547,15547
+D-1351,2025-11-20,Alicia Mendoza,North America,Hardware,EdgeBox Compact,Rekall Travel,1,8907,8907
+D-1352,2025-11-20,Diana Okafor,EMEA,Services,Premium Support,Aperture Labs,1,8224,8224
+D-1353,2025-11-21,Henry Patel,North America,Software,Atlas Automate,Black Mesa Research,1,6823,6823
+D-1354,2025-11-21,Alicia Mendoza,North America,Services,Training Bootcamp,Northwind Logistics,3,3664,10992
+D-1355,2025-11-21,Alicia Mendoza,North America,Software,Atlas CRM Pro,Rekall Travel,2,12471,24942
+D-1356,2025-11-21,Chen Wei,APAC,Software,Atlas CRM Pro,Cyberdyne Robotics,1,11544,11544
+D-1357,2025-11-24,Henry Patel,North America,Software,Atlas CRM Pro,Northwind Logistics,2,11681,23362
+D-1358,2025-11-24,Erik Lindqvist,EMEA,Services,Training Bootcamp,Gringotts Finance,1,4595,4595
+D-1359,2025-11-24,Chen Wei,APAC,Software,Atlas Analytics,Acme Healthcare,1,7839,7839
+D-1360,2025-11-24,Erik Lindqvist,EMEA,Hardware,EdgeBox Sensor Kit,Gringotts Finance,2,2796,5592
+D-1361,2025-11-25,Diana Okafor,EMEA,Subscriptions,Cloud Tier - Scale,Vandelay Imports,2,15927,31854
+D-1362,2025-11-25,Alicia Mendoza,North America,Software,Atlas Analytics,Rekall Travel,2,8634,17268
+D-1363,2025-11-25,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Scale,Soylent Foods,1,16002,16002
+D-1364,2025-11-25,Felix Romero,LATAM,Subscriptions,Cloud Tier - Starter,Krusty Krab Holdings,10,2684,26840
+D-1365,2025-11-26,Diana Okafor,EMEA,Subscriptions,Cloud Tier - Scale,Monsters Inc.,1,16345,16345
+D-1366,2025-11-26,Erik Lindqvist,EMEA,Services,Training Bootcamp,Globex Industries,2,4642,9284
+D-1367,2025-11-27,Chen Wei,APAC,Subscriptions,Cloud Tier - Scale,Buy n Large,2,12660,25320
+D-1368,2025-11-27,Diana Okafor,EMEA,Subscriptions,Cloud Tier - Starter,Weyland-Yutani,2,2429,4858
+D-1369,2025-11-28,Brandon Cole,North America,Services,Training Bootcamp,Black Mesa Research,1,4121,4121
+D-1370,2025-11-28,Felix Romero,LATAM,Subscriptions,Cloud Tier - Starter,Krusty Krab Holdings,2,2469,4938
+D-1371,2025-12-01,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Growth,Wonka Confections,4,5911,23644
+D-1372,2025-12-01,Grace Tanaka,APAC,Services,Implementation,Cyberdyne Robotics,4,23060,92240
+D-1373,2025-12-01,Erik Lindqvist,EMEA,Hardware,EdgeBox Server,Wayne Enterprises,1,16133,16133
+D-1374,2025-12-02,Grace Tanaka,APAC,Hardware,EdgeBox Sensor Kit,Pied Piper Tech,1,2725,2725
+D-1375,2025-12-02,Felix Romero,LATAM,Hardware,EdgeBox Compact,Initech Systems,1,8881,8881
+D-1376,2025-12-03,Brandon Cole,North America,Software,Atlas CRM Pro,Stark Manufacturing,1,10535,10535
+D-1377,2025-12-03,Felix Romero,LATAM,Services,Implementation,Initech Systems,2,21259,42518
+D-1378,2025-12-03,Diana Okafor,EMEA,Subscriptions,Cloud Tier - Starter,Tyrell Group,2,2162,4324
+D-1379,2025-12-03,Erik Lindqvist,EMEA,Services,Premium Support,Tyrell Group,1,7353,7353
+D-1380,2025-12-04,Brandon Cole,North America,Hardware,EdgeBox Sensor Kit,Wonka Confections,5,3412,17060
+D-1381,2025-12-04,Diana Okafor,EMEA,Services,Premium Support,Wayne Enterprises,1,6390,6390
+D-1382,2025-12-04,Grace Tanaka,APAC,Hardware,EdgeBox Sensor Kit,Dunder Mifflin,1,3503,3503
+D-1383,2025-12-04,Chen Wei,APAC,Hardware,EdgeBox Compact,Pied Piper Tech,2,10374,20748
+D-1384,2025-12-05,Grace Tanaka,APAC,Hardware,EdgeBox Sensor Kit,Pied Piper Tech,2,3328,6656
+D-1385,2025-12-05,Diana Okafor,EMEA,Hardware,EdgeBox Sensor Kit,Weyland-Yutani,1,3474,3474
+D-1386,2025-12-08,Chen Wei,APAC,Subscriptions,Cloud Tier - Growth,Buy n Large,2,6815,13630
+D-1387,2025-12-08,Diana Okafor,EMEA,Services,Premium Support,Gringotts Finance,3,6531,19593
+D-1388,2025-12-09,Henry Patel,North America,Software,Atlas Automate,Wonka Confections,1,6705,6705
+D-1389,2025-12-09,Grace Tanaka,APAC,Software,Atlas Analytics,Dunder Mifflin,10,8447,84470
+D-1390,2025-12-09,Grace Tanaka,APAC,Services,Training Bootcamp,Acme Healthcare,2,4023,8046
+D-1391,2025-12-09,Brandon Cole,North America,Software,Atlas Analytics,Massive Dynamic,2,8130,16260
+D-1392,2025-12-10,Grace Tanaka,APAC,Hardware,EdgeBox Sensor Kit,Buy n Large,1,2730,2730
+D-1393,2025-12-11,Henry Patel,North America,Hardware,EdgeBox Sensor Kit,Rekall Travel,1,3372,3372
+D-1394,2025-12-11,Chen Wei,APAC,Hardware,EdgeBox Sensor Kit,Acme Healthcare,1,3004,3004
+D-1395,2025-12-12,Brandon Cole,North America,Subscriptions,Cloud Tier - Scale,Soylent Foods,1,13817,13817
+D-1396,2025-12-15,Felix Romero,LATAM,Services,Premium Support,Initech Systems,1,7943,7943
+D-1397,2025-12-15,Erik Lindqvist,EMEA,Software,Atlas CRM Pro,Wayne Enterprises,2,11435,22870
+D-1398,2025-12-15,Chen Wei,APAC,Subscriptions,Cloud Tier - Scale,Cyberdyne Robotics,1,14726,14726
+D-1399,2025-12-15,Grace Tanaka,APAC,Services,Premium Support,Cyberdyne Robotics,4,7792,31168
+D-1400,2025-12-16,Grace Tanaka,APAC,Software,Atlas CRM Pro,Nakatomi Trading,2,10910,21820
+D-1401,2025-12-16,Grace Tanaka,APAC,Software,Atlas CRM Pro,Nakatomi Trading,1,11202,11202
+D-1402,2025-12-16,Brandon Cole,North America,Subscriptions,Cloud Tier - Starter,Stark Manufacturing,2,2427,4854
+D-1403,2025-12-16,Diana Okafor,EMEA,Services,Premium Support,Wayne Enterprises,1,8316,8316
+D-1404,2025-12-17,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Starter,Dunder Mifflin,2,2291,4582
+D-1405,2025-12-17,Chen Wei,APAC,Subscriptions,Cloud Tier - Growth,Nakatomi Trading,3,6754,20262
+D-1406,2025-12-17,Chen Wei,APAC,Hardware,EdgeBox Sensor Kit,Acme Healthcare,1,2832,2832
+D-1407,2025-12-18,Grace Tanaka,APAC,Services,Implementation,Cogswell Cogs,2,21232,42464
+D-1408,2025-12-18,Chen Wei,APAC,Services,Training Bootcamp,Cyberdyne Robotics,1,3747,3747
+D-1409,2025-12-19,Alicia Mendoza,North America,Hardware,EdgeBox Sensor Kit,Northwind Logistics,1,2907,2907
+D-1410,2025-12-19,Henry Patel,North America,Services,Implementation,Planet Express,1,24243,24243
+D-1411,2025-12-19,Brandon Cole,North America,Subscriptions,Cloud Tier - Starter,Northwind Logistics,4,2199,8796
+D-1412,2025-12-19,Diana Okafor,EMEA,Services,Training Bootcamp,Gringotts Finance,1,4146,4146
+D-1413,2025-12-22,Brandon Cole,North America,Subscriptions,Cloud Tier - Starter,Stark Manufacturing,1,2431,2431
+D-1414,2025-12-22,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Scale,Planet Express,2,16631,33262
+D-1415,2025-12-22,Diana Okafor,EMEA,Hardware,EdgeBox Compact,Globex Industries,1,9355,9355
+D-1416,2025-12-22,Henry Patel,North America,Software,Atlas Analytics,Massive Dynamic,1,9106,9106
+D-1417,2025-12-23,Chen Wei,APAC,Subscriptions,Cloud Tier - Starter,Cyberdyne Robotics,2,2626,5252
+D-1418,2025-12-23,Felix Romero,LATAM,Services,Training Bootcamp,Hooli Networks,2,3782,7564
+D-1419,2025-12-23,Erik Lindqvist,EMEA,Hardware,EdgeBox Compact,Gringotts Finance,5,9842,49210
+D-1420,2025-12-23,Brandon Cole,North America,Software,Atlas Automate,Rekall Travel,5,7346,36730
+D-1421,2025-12-24,Chen Wei,APAC,Hardware,EdgeBox Server,Cyberdyne Robotics,2,19774,39548
+D-1422,2025-12-24,Grace Tanaka,APAC,Services,Premium Support,Cyberdyne Robotics,2,6980,13960
+D-1423,2025-12-25,Brandon Cole,North America,Subscriptions,Cloud Tier - Growth,Stark Manufacturing,1,6450,6450
+D-1424,2025-12-25,Felix Romero,LATAM,Services,Premium Support,Oceanic Air,1,6381,6381
+D-1425,2025-12-25,Brandon Cole,North America,Subscriptions,Cloud Tier - Scale,Planet Express,2,15358,30716
+D-1426,2025-12-25,Grace Tanaka,APAC,Hardware,EdgeBox Server,Dunder Mifflin,3,17971,53913
+D-1427,2025-12-26,Felix Romero,LATAM,Services,Training Bootcamp,Spacely Sprockets,1,4644,4644
+D-1428,2025-12-26,Alicia Mendoza,North America,Software,Atlas CRM Pro,Stark Manufacturing,4,13212,52848
+D-1429,2025-12-26,Chen Wei,APAC,Services,Premium Support,Dunder Mifflin,1,8531,8531
+D-1430,2025-12-29,Erik Lindqvist,EMEA,Software,Atlas Automate,Gringotts Finance,2,6132,12264
+D-1431,2025-12-29,Chen Wei,APAC,Software,Atlas CRM Pro,Dunder Mifflin,2,12814,25628
+D-1432,2025-12-30,Brandon Cole,North America,Subscriptions,Cloud Tier - Scale,Stark Manufacturing,2,14399,28798
+D-1433,2025-12-30,Diana Okafor,EMEA,Services,Training Bootcamp,Monsters Inc.,1,4446,4446
+D-1434,2025-12-30,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Scale,Cyberdyne Robotics,2,13321,26642
+D-1435,2025-12-30,Brandon Cole,North America,Software,Atlas Analytics,Black Mesa Research,1,7988,7988
+D-1436,2025-12-31,Chen Wei,APAC,Software,Atlas Analytics,Cogswell Cogs,4,8781,35124
+D-1437,2025-12-31,Felix Romero,LATAM,Subscriptions,Cloud Tier - Scale,Umbrella Bio,2,12983,25966
+D-1438,2026-01-01,Diana Okafor,EMEA,Software,Atlas Analytics,Wayne Enterprises,1,7539,7539
+D-1439,2026-01-01,Felix Romero,LATAM,Services,Implementation,Hooli Networks,2,20335,40670
+D-1440,2026-01-01,Diana Okafor,EMEA,Services,Training Bootcamp,Gringotts Finance,2,4440,8880
+D-1441,2026-01-01,Erik Lindqvist,EMEA,Hardware,EdgeBox Server,Vandelay Imports,4,16896,67584
+D-1442,2026-01-02,Henry Patel,North America,Services,Implementation,Stark Manufacturing,2,22911,45822
+D-1443,2026-01-02,Alicia Mendoza,North America,Hardware,EdgeBox Sensor Kit,Black Mesa Research,1,3546,3546
+D-1444,2026-01-05,Chen Wei,APAC,Services,Premium Support,Buy n Large,2,7697,15394
+D-1445,2026-01-05,Diana Okafor,EMEA,Software,Atlas CRM Pro,Globex Industries,5,11633,58165
+D-1446,2026-01-05,Grace Tanaka,APAC,Services,Implementation,Nakatomi Trading,1,22928,22928
+D-1447,2026-01-06,Erik Lindqvist,EMEA,Software,Atlas Analytics,Gringotts Finance,1,9573,9573
+D-1448,2026-01-06,Chen Wei,APAC,Services,Training Bootcamp,Pied Piper Tech,1,4369,4369
+D-1449,2026-01-07,Erik Lindqvist,EMEA,Subscriptions,Cloud Tier - Scale,Weyland-Yutani,4,16007,64028
+D-1450,2026-01-08,Grace Tanaka,APAC,Software,Atlas Analytics,Dunder Mifflin,2,7365,14730
+D-1451,2026-01-09,Brandon Cole,North America,Software,Atlas CRM Pro,Soylent Foods,2,10790,21580
+D-1452,2026-01-09,Erik Lindqvist,EMEA,Software,Atlas Automate,Aperture Labs,1,6940,6940
+D-1453,2026-01-12,Alicia Mendoza,North America,Hardware,EdgeBox Sensor Kit,Rekall Travel,1,2781,2781
+D-1454,2026-01-13,Henry Patel,North America,Services,Premium Support,Black Mesa Research,2,8309,16618
+D-1455,2026-01-14,Erik Lindqvist,EMEA,Software,Atlas Analytics,Wayne Enterprises,2,8523,17046
+D-1456,2026-01-14,Alicia Mendoza,North America,Hardware,EdgeBox Server,Northwind Logistics,2,17368,34736
+D-1457,2026-01-15,Grace Tanaka,APAC,Hardware,EdgeBox Server,Pied Piper Tech,1,20246,20246
+D-1458,2026-01-16,Felix Romero,LATAM,Software,Atlas Analytics,Spacely Sprockets,2,7359,14718
+D-1459,2026-01-19,Grace Tanaka,APAC,Software,Atlas Analytics,Dunder Mifflin,3,9197,27591
+D-1460,2026-01-20,Henry Patel,North America,Software,Atlas CRM Pro,Black Mesa Research,1,12230,12230
+D-1461,2026-01-21,Henry Patel,North America,Hardware,EdgeBox Sensor Kit,Planet Express,10,3465,34650
+D-1462,2026-01-21,Diana Okafor,EMEA,Software,Atlas Automate,Globex Industries,5,5486,27430
+D-1463,2026-01-22,Felix Romero,LATAM,Software,Atlas CRM Pro,Krusty Krab Holdings,2,13256,26512
+D-1464,2026-01-23,Diana Okafor,EMEA,Services,Training Bootcamp,Vandelay Imports,1,4781,4781
+D-1465,2026-01-26,Erik Lindqvist,EMEA,Software,Atlas Analytics,Globex Industries,5,9513,47565
+D-1466,2026-01-26,Felix Romero,LATAM,Services,Premium Support,Vault-Tec Energy,1,6590,6590
+D-1467,2026-01-27,Brandon Cole,North America,Subscriptions,Cloud Tier - Starter,Northwind Logistics,1,2734,2734
+D-1468,2026-01-27,Erik Lindqvist,EMEA,Hardware,EdgeBox Sensor Kit,Weyland-Yutani,2,3426,6852
+D-1469,2026-01-27,Erik Lindqvist,EMEA,Hardware,EdgeBox Server,Wayne Enterprises,5,16035,80175
+D-1470,2026-01-27,Brandon Cole,North America,Software,Atlas Automate,Stark Manufacturing,1,6335,6335
+D-1471,2026-01-28,Diana Okafor,EMEA,Services,Premium Support,Gringotts Finance,2,8293,16586
+D-1472,2026-01-28,Erik Lindqvist,EMEA,Subscriptions,Cloud Tier - Scale,Globex Industries,1,16051,16051
+D-1473,2026-01-28,Diana Okafor,EMEA,Hardware,EdgeBox Sensor Kit,Weyland-Yutani,1,3370,3370
+D-1474,2026-01-29,Alicia Mendoza,North America,Services,Implementation,Planet Express,4,22331,89324
+D-1475,2026-01-29,Brandon Cole,North America,Software,Atlas Automate,Stark Manufacturing,1,7034,7034
+D-1476,2026-01-30,Diana Okafor,EMEA,Services,Implementation,Aperture Labs,4,24888,99552
+D-1477,2026-01-30,Erik Lindqvist,EMEA,Software,Atlas Analytics,Globex Industries,10,7729,77290
+D-1478,2026-02-02,Brandon Cole,North America,Hardware,EdgeBox Sensor Kit,Stark Manufacturing,1,3163,3163
+D-1479,2026-02-02,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Scale,Dunder Mifflin,1,13990,13990
+D-1480,2026-02-03,Diana Okafor,EMEA,Software,Atlas Automate,Gringotts Finance,2,7136,14272
+D-1481,2026-02-03,Diana Okafor,EMEA,Subscriptions,Cloud Tier - Growth,Gringotts Finance,1,6689,6689
+D-1482,2026-02-03,Brandon Cole,North America,Hardware,EdgeBox Compact,Rekall Travel,1,8916,8916
+D-1483,2026-02-04,Alicia Mendoza,North America,Services,Implementation,Black Mesa Research,1,23857,23857
+D-1484,2026-02-04,Felix Romero,LATAM,Services,Implementation,Hooli Networks,1,20805,20805
+D-1485,2026-02-05,Alicia Mendoza,North America,Services,Premium Support,Black Mesa Research,2,8624,17248
+D-1486,2026-02-05,Brandon Cole,North America,Hardware,EdgeBox Server,Massive Dynamic,1,19708,19708
+D-1487,2026-02-05,Alicia Mendoza,North America,Hardware,EdgeBox Server,Rekall Travel,1,19832,19832
+D-1488,2026-02-06,Diana Okafor,EMEA,Subscriptions,Cloud Tier - Starter,Aperture Labs,3,2542,7626
+D-1489,2026-02-06,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Scale,Black Mesa Research,5,14777,73885
+D-1490,2026-02-09,Henry Patel,North America,Services,Training Bootcamp,Wonka Confections,2,3618,7236
+D-1491,2026-02-09,Diana Okafor,EMEA,Software,Atlas CRM Pro,Monsters Inc.,1,13504,13504
+D-1492,2026-02-10,Felix Romero,LATAM,Subscriptions,Cloud Tier - Scale,Umbrella Bio,5,15998,79990
+D-1493,2026-02-10,Alicia Mendoza,North America,Software,Atlas Automate,Soylent Foods,2,7065,14130
+D-1494,2026-02-11,Felix Romero,LATAM,Subscriptions,Cloud Tier - Scale,Vault-Tec Energy,1,12764,12764
+D-1495,2026-02-12,Chen Wei,APAC,Subscriptions,Cloud Tier - Scale,Dunder Mifflin,2,16504,33008
+D-1496,2026-02-12,Chen Wei,APAC,Subscriptions,Cloud Tier - Scale,Cogswell Cogs,2,16365,32730
+D-1497,2026-02-13,Chen Wei,APAC,Services,Implementation,Pied Piper Tech,2,20644,41288
+D-1498,2026-02-13,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Scale,Rekall Travel,3,15678,47034
+D-1499,2026-02-16,Felix Romero,LATAM,Subscriptions,Cloud Tier - Starter,Umbrella Bio,2,2115,4230
+D-1500,2026-02-16,Felix Romero,LATAM,Subscriptions,Cloud Tier - Scale,Initech Systems,1,16598,16598
+D-1501,2026-02-17,Felix Romero,LATAM,Services,Premium Support,Initech Systems,2,6936,13872
+D-1502,2026-02-18,Brandon Cole,North America,Subscriptions,Cloud Tier - Scale,Northwind Logistics,1,14231,14231
+D-1503,2026-02-18,Chen Wei,APAC,Services,Implementation,Dunder Mifflin,3,21018,63054
+D-1504,2026-02-18,Henry Patel,North America,Subscriptions,Cloud Tier - Starter,Massive Dynamic,1,2093,2093
+D-1505,2026-02-19,Alicia Mendoza,North America,Hardware,EdgeBox Sensor Kit,Wonka Confections,10,2791,27910
+D-1506,2026-02-19,Grace Tanaka,APAC,Software,Atlas Automate,Nakatomi Trading,1,7248,7248
+D-1507,2026-02-19,Felix Romero,LATAM,Subscriptions,Cloud Tier - Starter,Spacely Sprockets,3,2547,7641
+D-1508,2026-02-20,Grace Tanaka,APAC,Software,Atlas Automate,Acme Healthcare,1,5835,5835
+D-1509,2026-02-20,Erik Lindqvist,EMEA,Subscriptions,Cloud Tier - Growth,Gringotts Finance,1,5273,5273
+D-1510,2026-02-23,Chen Wei,APAC,Software,Atlas CRM Pro,Pied Piper Tech,1,10515,10515
+D-1511,2026-02-23,Henry Patel,North America,Hardware,EdgeBox Server,Stark Manufacturing,1,16222,16222
+D-1512,2026-02-23,Brandon Cole,North America,Services,Premium Support,Stark Manufacturing,1,7269,7269
+D-1513,2026-02-23,Erik Lindqvist,EMEA,Software,Atlas Analytics,Weyland-Yutani,1,9483,9483
+D-1514,2026-02-24,Alicia Mendoza,North America,Hardware,EdgeBox Compact,Planet Express,1,8995,8995
+D-1515,2026-02-24,Alicia Mendoza,North America,Software,Atlas Automate,Stark Manufacturing,1,6100,6100
+D-1516,2026-02-24,Diana Okafor,EMEA,Services,Training Bootcamp,Globex Industries,3,4601,13803
+D-1517,2026-02-24,Henry Patel,North America,Subscriptions,Cloud Tier - Starter,Massive Dynamic,1,2097,2097
+D-1518,2026-02-25,Chen Wei,APAC,Software,Atlas Analytics,Buy n Large,1,9645,9645
+D-1519,2026-02-26,Diana Okafor,EMEA,Software,Atlas Automate,Globex Industries,1,7337,7337
+D-1520,2026-02-26,Chen Wei,APAC,Subscriptions,Cloud Tier - Starter,Pied Piper Tech,1,2564,2564
+D-1521,2026-02-27,Grace Tanaka,APAC,Services,Training Bootcamp,Dunder Mifflin,2,4649,9298
+D-1522,2026-03-02,Grace Tanaka,APAC,Software,Atlas Analytics,Dunder Mifflin,1,8670,8670
+D-1523,2026-03-03,Brandon Cole,North America,Subscriptions,Cloud Tier - Starter,Stark Manufacturing,2,2665,5330
+D-1524,2026-03-04,Erik Lindqvist,EMEA,Services,Implementation,Monsters Inc.,2,21822,43644
+D-1525,2026-03-04,Grace Tanaka,APAC,Software,Atlas Automate,Cogswell Cogs,4,6772,27088
+D-1526,2026-03-04,Felix Romero,LATAM,Subscriptions,Cloud Tier - Scale,Umbrella Bio,1,14392,14392
+D-1527,2026-03-04,Felix Romero,LATAM,Software,Atlas CRM Pro,Hooli Networks,3,11291,33873
+D-1528,2026-03-05,Brandon Cole,North America,Hardware,EdgeBox Server,Soylent Foods,1,19316,19316
+D-1529,2026-03-05,Felix Romero,LATAM,Hardware,EdgeBox Compact,Vault-Tec Energy,1,10228,10228
+D-1530,2026-03-05,Diana Okafor,EMEA,Services,Implementation,Monsters Inc.,2,24423,48846
+D-1531,2026-03-05,Chen Wei,APAC,Software,Atlas Analytics,Pied Piper Tech,2,8254,16508
+D-1532,2026-03-06,Chen Wei,APAC,Hardware,EdgeBox Server,Buy n Large,2,15611,31222
+D-1533,2026-03-09,Felix Romero,LATAM,Subscriptions,Cloud Tier - Scale,Umbrella Bio,1,15907,15907
+D-1534,2026-03-10,Alicia Mendoza,North America,Hardware,EdgeBox Server,Black Mesa Research,1,17709,17709
+D-1535,2026-03-11,Felix Romero,LATAM,Hardware,EdgeBox Sensor Kit,Umbrella Bio,3,2968,8904
+D-1536,2026-03-11,Brandon Cole,North America,Hardware,EdgeBox Compact,Northwind Logistics,1,8809,8809
+D-1537,2026-03-11,Diana Okafor,EMEA,Hardware,EdgeBox Server,Vandelay Imports,2,16753,33506
+D-1538,2026-03-11,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Growth,Northwind Logistics,2,5338,10676
+D-1539,2026-03-12,Diana Okafor,EMEA,Hardware,EdgeBox Compact,Gringotts Finance,2,10416,20832
+D-1540,2026-03-13,Felix Romero,LATAM,Services,Premium Support,Hooli Networks,1,7055,7055
+D-1541,2026-03-13,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Starter,Acme Healthcare,1,2760,2760
+D-1542,2026-03-13,Felix Romero,LATAM,Services,Training Bootcamp,Vault-Tec Energy,2,3926,7852
+D-1543,2026-03-13,Henry Patel,North America,Software,Atlas Analytics,Black Mesa Research,10,8859,88590
+D-1544,2026-03-16,Erik Lindqvist,EMEA,Hardware,EdgeBox Server,Tyrell Group,2,16598,33196
+D-1545,2026-03-16,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Growth,Pied Piper Tech,2,6398,12796
+D-1546,2026-03-16,Erik Lindqvist,EMEA,Hardware,EdgeBox Compact,Weyland-Yutani,1,10496,10496
+D-1547,2026-03-17,Felix Romero,LATAM,Subscriptions,Cloud Tier - Scale,Vault-Tec Energy,1,14651,14651
+D-1548,2026-03-17,Felix Romero,LATAM,Services,Training Bootcamp,Hooli Networks,3,4629,13887
+D-1549,2026-03-18,Erik Lindqvist,EMEA,Software,Atlas Analytics,Monsters Inc.,1,7885,7885
+D-1550,2026-03-18,Chen Wei,APAC,Subscriptions,Cloud Tier - Growth,Pied Piper Tech,2,5500,11000
+D-1551,2026-03-19,Grace Tanaka,APAC,Hardware,EdgeBox Sensor Kit,Pied Piper Tech,1,3002,3002
+D-1552,2026-03-19,Henry Patel,North America,Software,Atlas CRM Pro,Stark Manufacturing,2,10900,21800
+D-1553,2026-03-19,Grace Tanaka,APAC,Services,Training Bootcamp,Pied Piper Tech,2,4667,9334
+D-1554,2026-03-20,Felix Romero,LATAM,Services,Implementation,Spacely Sprockets,3,25212,75636
+D-1555,2026-03-20,Chen Wei,APAC,Software,Atlas Analytics,Dunder Mifflin,1,9741,9741
+D-1556,2026-03-23,Alicia Mendoza,North America,Services,Premium Support,Wonka Confections,1,8115,8115
+D-1557,2026-03-24,Henry Patel,North America,Software,Atlas Analytics,Soylent Foods,2,8840,17680
+D-1558,2026-03-24,Henry Patel,North America,Services,Implementation,Northwind Logistics,1,20016,20016
+D-1559,2026-03-25,Felix Romero,LATAM,Services,Training Bootcamp,Umbrella Bio,1,3575,3575
+D-1560,2026-03-26,Felix Romero,LATAM,Hardware,EdgeBox Compact,Umbrella Bio,1,9810,9810
+D-1561,2026-03-26,Brandon Cole,North America,Software,Atlas CRM Pro,Wonka Confections,5,11841,59205
+D-1562,2026-03-27,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Growth,Cyberdyne Robotics,1,6722,6722
+D-1563,2026-03-27,Diana Okafor,EMEA,Software,Atlas Automate,Weyland-Yutani,1,5871,5871
+D-1564,2026-03-27,Diana Okafor,EMEA,Subscriptions,Cloud Tier - Scale,Globex Industries,2,13060,26120
+D-1565,2026-03-30,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Growth,Pied Piper Tech,2,6222,12444
+D-1566,2026-03-31,Brandon Cole,North America,Subscriptions,Cloud Tier - Growth,Northwind Logistics,1,5308,5308
+D-1567,2026-04-01,Erik Lindqvist,EMEA,Services,Premium Support,Tyrell Group,2,7918,15836
+D-1568,2026-04-02,Brandon Cole,North America,Subscriptions,Cloud Tier - Growth,Wonka Confections,2,6361,12722
+D-1569,2026-04-02,Brandon Cole,North America,Services,Training Bootcamp,Stark Manufacturing,1,4559,4559
+D-1570,2026-04-02,Diana Okafor,EMEA,Hardware,EdgeBox Compact,Vandelay Imports,2,9535,19070
+D-1571,2026-04-02,Henry Patel,North America,Hardware,EdgeBox Server,Planet Express,1,15315,15315
+D-1572,2026-04-03,Henry Patel,North America,Software,Atlas Automate,Stark Manufacturing,2,5584,11168
+D-1573,2026-04-06,Diana Okafor,EMEA,Services,Premium Support,Gringotts Finance,1,6488,6488
+D-1574,2026-04-06,Alicia Mendoza,North America,Hardware,EdgeBox Compact,Black Mesa Research,3,9249,27747
+D-1575,2026-04-06,Brandon Cole,North America,Software,Atlas CRM Pro,Northwind Logistics,6,12588,75528
+D-1576,2026-04-07,Henry Patel,North America,Subscriptions,Cloud Tier - Starter,Wonka Confections,3,2107,6321
+D-1577,2026-04-07,Chen Wei,APAC,Software,Atlas Analytics,Dunder Mifflin,1,8389,8389
+D-1578,2026-04-07,Henry Patel,North America,Services,Implementation,Soylent Foods,2,23295,46590
+D-1579,2026-04-08,Brandon Cole,North America,Services,Implementation,Planet Express,6,23177,139062
+D-1580,2026-04-08,Grace Tanaka,APAC,Hardware,EdgeBox Sensor Kit,Cogswell Cogs,1,3377,3377
+D-1581,2026-04-09,Henry Patel,North America,Services,Premium Support,Stark Manufacturing,6,7367,44202
+D-1582,2026-04-09,Felix Romero,LATAM,Software,Atlas CRM Pro,Vault-Tec Energy,3,12089,36267
+D-1583,2026-04-10,Felix Romero,LATAM,Services,Training Bootcamp,Spacely Sprockets,2,4349,8698
+D-1584,2026-04-10,Diana Okafor,EMEA,Services,Premium Support,Aperture Labs,4,7818,31272
+D-1585,2026-04-13,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Growth,Soylent Foods,1,5945,5945
+D-1586,2026-04-14,Brandon Cole,North America,Services,Premium Support,Black Mesa Research,2,8558,17116
+D-1587,2026-04-14,Diana Okafor,EMEA,Services,Training Bootcamp,Weyland-Yutani,1,3866,3866
+D-1588,2026-04-15,Brandon Cole,North America,Services,Premium Support,Planet Express,1,8582,8582
+D-1589,2026-04-15,Alicia Mendoza,North America,Software,Atlas Analytics,Rekall Travel,2,8646,17292
+D-1590,2026-04-15,Brandon Cole,North America,Subscriptions,Cloud Tier - Starter,Wonka Confections,3,2445,7335
+D-1591,2026-04-15,Henry Patel,North America,Hardware,EdgeBox Sensor Kit,Black Mesa Research,3,3504,10512
+D-1592,2026-04-16,Henry Patel,North America,Subscriptions,Cloud Tier - Scale,Black Mesa Research,2,12821,25642
+D-1593,2026-04-16,Diana Okafor,EMEA,Software,Atlas CRM Pro,Aperture Labs,1,12481,12481
+D-1594,2026-04-16,Felix Romero,LATAM,Subscriptions,Cloud Tier - Scale,Initech Systems,1,13039,13039
+D-1595,2026-04-17,Brandon Cole,North America,Hardware,EdgeBox Compact,Massive Dynamic,1,11065,11065
+D-1596,2026-04-17,Henry Patel,North America,Hardware,EdgeBox Server,Black Mesa Research,1,17538,17538
+D-1597,2026-04-17,Brandon Cole,North America,Services,Premium Support,Planet Express,4,8526,34104
+D-1598,2026-04-17,Henry Patel,North America,Software,Atlas CRM Pro,Northwind Logistics,2,11758,23516
+D-1599,2026-04-20,Chen Wei,APAC,Subscriptions,Cloud Tier - Scale,Buy n Large,1,14010,14010
+D-1600,2026-04-20,Felix Romero,LATAM,Services,Training Bootcamp,Oceanic Air,1,4337,4337
+D-1601,2026-04-21,Erik Lindqvist,EMEA,Services,Implementation,Aperture Labs,20,21689,433780
+D-1602,2026-04-21,Grace Tanaka,APAC,Subscriptions,Cloud Tier - Starter,Nakatomi Trading,3,2409,7227
+D-1603,2026-04-22,Diana Okafor,EMEA,Hardware,EdgeBox Server,Vandelay Imports,2,16869,33738
+D-1604,2026-04-22,Chen Wei,APAC,Subscriptions,Cloud Tier - Scale,Nakatomi Trading,10,13098,130980
+D-1605,2026-04-22,Felix Romero,LATAM,Subscriptions,Cloud Tier - Scale,Initech Systems,2,14771,29542
+D-1606,2026-04-23,Erik Lindqvist,EMEA,Services,Implementation,Globex Industries,2,18867,37734
+D-1607,2026-04-23,Alicia Mendoza,North America,Hardware,EdgeBox Server,Wonka Confections,2,16169,32338
+D-1608,2026-04-23,Erik Lindqvist,EMEA,Software,Atlas Automate,Globex Industries,2,6007,12014
+D-1609,2026-04-23,Alicia Mendoza,North America,Hardware,EdgeBox Sensor Kit,Planet Express,1,3553,3553
+D-1610,2026-04-24,Grace Tanaka,APAC,Hardware,EdgeBox Server,Cogswell Cogs,2,19614,39228
+D-1611,2026-04-24,Alicia Mendoza,North America,Services,Implementation,Rekall Travel,1,23902,23902
+D-1612,2026-04-27,Alicia Mendoza,North America,Subscriptions,Cloud Tier - Scale,Wonka Confections,1,16104,16104
+D-1613,2026-04-28,Diana Okafor,EMEA,Subscriptions,Cloud Tier - Growth,Aperture Labs,2,6084,12168
+D-1614,2026-04-28,Diana Okafor,EMEA,Hardware,EdgeBox Compact,Monsters Inc.,2,10337,20674
+D-1615,2026-04-28,Chen Wei,APAC,Subscriptions,Cloud Tier - Scale,Cogswell Cogs,1,12502,12502
+D-1616,2026-04-28,Erik Lindqvist,EMEA,Software,Atlas Automate,Tyrell Group,2,5930,11860
+D-1617,2026-04-29,Alicia Mendoza,North America,Software,Atlas Automate,Black Mesa Research,2,6925,13850
+D-1618,2026-04-29,Erik Lindqvist,EMEA,Services,Premium Support,Aperture Labs,1,7967,7967
+D-1619,2026-04-30,Brandon Cole,North America,Services,Training Bootcamp,Soylent Foods,2,4247,8494
+D-1620,2026-04-30,Diana Okafor,EMEA,Hardware,EdgeBox Server,Aperture Labs,1,16885,16885

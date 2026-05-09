@@ -1,0 +1,31 @@
+customer_key,customer_name,region,segment
+200,Northwind Logistics,North America,Enterprise
+201,Globex Industries,EMEA,Mid-Market
+202,Acme Healthcare,APAC,SMB
+203,Initech Systems,LATAM,Enterprise
+204,Stark Manufacturing,North America,Mid-Market
+205,Wayne Enterprises,EMEA,SMB
+206,Cyberdyne Robotics,APAC,Enterprise
+207,Umbrella Bio,LATAM,Mid-Market
+208,Soylent Foods,North America,SMB
+209,Tyrell Group,EMEA,Enterprise
+210,Pied Piper Tech,APAC,Mid-Market
+211,Hooli Networks,LATAM,SMB
+212,Massive Dynamic,North America,Enterprise
+213,Vandelay Imports,EMEA,Mid-Market
+214,Dunder Mifflin,APAC,SMB
+215,Oceanic Air,LATAM,Enterprise
+216,Wonka Confections,North America,Mid-Market
+217,Gringotts Finance,EMEA,SMB
+218,Cogswell Cogs,APAC,Enterprise
+219,Spacely Sprockets,LATAM,Mid-Market
+220,Black Mesa Research,North America,SMB
+221,Aperture Labs,EMEA,Enterprise
+222,Nakatomi Trading,APAC,Mid-Market
+223,Vault-Tec Energy,LATAM,SMB
+224,Rekall Travel,North America,Enterprise
+225,Weyland-Yutani,EMEA,Mid-Market
+226,Buy n Large,APAC,SMB
+227,Krusty Krab Holdings,LATAM,Enterprise
+228,Planet Express,North America,Mid-Market
+229,Monsters Inc.,EMEA,SMB

@@ -1,0 +1,13 @@
+product_key,product_name,category,list_price
+101,Atlas CRM Pro,Software,12000
+102,Atlas Analytics,Software,8500
+103,Atlas Automate,Software,6400
+104,EdgeBox Server,Hardware,18000
+105,EdgeBox Compact,Hardware,9800
+106,EdgeBox Sensor Kit,Hardware,3200
+107,Implementation,Services,22000
+108,Premium Support,Services,7500
+109,Training Bootcamp,Services,4200
+110,Cloud Tier - Starter,Subscriptions,2400
+111,Cloud Tier - Growth,Subscriptions,6000
+112,Cloud Tier - Scale,Subscriptions,14500
